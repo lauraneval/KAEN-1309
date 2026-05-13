@@ -1,0 +1,10 @@
+input/
+output/
+input_json/
+json_id/
+
+.venv/
+__pycache__/
+.env
+
+*.rar
